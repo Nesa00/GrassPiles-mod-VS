@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "grasspiles",
+  "name": "Grass Piles",
+  "authors": ["Nesa00"],
+  "description": "Neatly stack dry grass in 3D ground piles up to 64 items per block, with infinite upward stacking.",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.22.0"
+  }
+}
